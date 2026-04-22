@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Advanced Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>JS Advanced: Core & Web APIs</h1>
+        <p class="rules">Complete the 25 functions in <code>solution.js</code>. Most questions require ES6+ features.</p>
+        <div id="score-board">Passed: <span id="pass-count">0</span> / 25</div>
+    </header>
+
+    <main id="app-container">
+        <!-- Sections will be populated with question boxes -->
+        <!-- Logic & Functions -->
+        <div class="question-box" id="q1"><h3>1. Simple Closure</h3><p>Create a counter function that returns another function. The inner function should increment a private variable.</p></div>
+        <div class="question-box" id="q2"><h3>2. Arrow & Rest</h3><p>Write <code>sumAll(...args)</code>. Use an arrow function to sum an unknown number of arguments.</p></div>
+        
+        <!-- Objects & Classes -->
+        <div class="question-box" id="q3"><h3>3. Destructuring</h3><p>Extract <code>name</code> and <code>theme</code> from a user object using nested destructuring.</p></div>
+        <div class="question-box" id="q4"><h3>4. Class Creation</h3><p>Create a <code>Vehicle</code> class with a constructor for <code>make</code> and a method <code>start()</code>.</p></div>
+        <div class="question-box" id="q5"><h3>5. Inheritance</h3><p>Create a <code>Car</code> class that extends <code>Vehicle</code> and adds a <code>drive()</code> method.</p></div>
+        
+        <!-- Asynchronous -->
+        <div class="question-box" id="q6"><h3>6. Basic Promise</h3><p>Return a Promise that resolves with "Success" after 100ms.</p></div>
+        <div class="question-box" id="q7"><h3>7. Async/Await Fetch</h3><p>Write an async function to fetch data from a URL and return the JSON.</p></div>
+        <div class="question-box" id="q8"><h3>8. Promise.all</h3><p>Wait for two separate promises to resolve and return their results as an array.</p></div>
+
+        <!-- Meta & Proxy -->
+        <div class="question-box" id="q9"><h3>9. Proxy Validation</h3><p>Create a Proxy that prevents setting a property 'age' to a value less than 0.</p></div>
+        <div class="question-box" id="q10"><h3>10. Reflect API</h3><p>Use <code>Reflect.has</code> to check if an object has a specific key.</p></div>
+
+        <!-- Typed Arrays & Modules -->
+        <div class="question-box" id="q11"><h3>11. Typed Array</h3><p>Create a <code>Uint8Array</code> of length 5 and set all values to 255.</p></div>
+        <div class="question-box" id="q12"><h3>12. Map Collection</h3><p>Create a <code>Map</code>, set a key 'id' to 101, and return the size of the Map.</p></div>
+
+        <!-- DOM Navigation & Windows -->
+        <div class="question-box" id="q13"><h3>13. Parent Node</h3><p>Given an element, return its parent's ID.</p></div>
+        <div class="question-box" id="q14"><h3>14. Sibling Navigation</h3><p>Find the next element sibling of a given DOM node.</p></div>
+        <div class="question-box" id="q15"><h3>15. URL Search Params</h3><p>Extract the value of a query parameter 'user' from a URL string.</p></div>
+        <div class="question-box" id="q16"><h3>16. LocalStorage Set</h3><p>Save an object to localStorage by stringifying it first.</p></div>
+
+        <!-- Web APIs & AJAX -->
+        <div class="question-box" id="q17"><h3>17. Navigator Online</h3><p>Return true if the browser is currently online.</p></div>
+        <div class="question-box" id="q18"><h3>18. Clipboard API</h3><p>Write a function that returns a Promise which writes text to the clipboard.</p></div>
+        <div class="question-box" id="q19"><h3>19. XHR Request</h3><p>Use the old <code>XMLHttpRequest</code> to get data from a URL (Mocked test).</p></div>
+
+        <!-- JSON & jQuery -->
+        <div class="question-box" id="q20"><h3>20. Deep JSON Parse</h3><p>Parse a string and return the value of <code>config.features[1]</code>.</p></div>
+        <div class="question-box" id="q21"><h3>21. jQuery Selector Mock</h3><p>Write a function <code>$mock(selector)</code> that works like jQuery for class selectors.</p></div>
+
+        <!-- Graphics & Canvas -->
+        <div class="question-box" id="q22"><h3>22. Canvas Context</h3><p>Get the '2d' context from a canvas element.</p></div>
+        <div class="question-box" id="q23"><h3>23. SVG Attribute</h3><p>Change the 'fill' color of an SVG circle element.</p></div>
+
+        <!-- Reference & Examples -->
+        <div class="question-box" id="q24"><h3>24. Object.freeze</h3><p>Freeze an object so its properties cannot be changed.</p></div>
+        <div class="question-box" id="q25"><h3>25. Find Index</h3><p>Use <code>findIndex</code> to find the position of a user named 'Bob' in an array.</p></div>
+    </main>
+
+    <script src="solution.js"></script>
+    <script src="tester.js"></script>
+</body>
+</html>
